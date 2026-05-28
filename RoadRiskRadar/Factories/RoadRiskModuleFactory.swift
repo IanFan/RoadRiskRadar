@@ -9,13 +9,9 @@ enum RoadRiskModuleFactory {
     }
     
     static func makeRoadRiskCheckViewModel() -> RoadRiskCheckViewModel {
-        let locationProvider = CoreLocationService()
-        
         // Prototype 第一階段先用 mock
-        let accidentDataProvider = MockAccidentDataService()
-        
-        // 之後要接 TDX 時，改成：
-        // let accidentDataProvider = TDXAccidentDataService()
+        let locationProvider = MockLocationService() // CoreLocationService()
+        let accidentDataProvider = MockAccidentDataService() // TDXAccidentDataService()
         
         let accidentRepository = InMemoryAccidentRepository()
         let riskEvaluator = SimpleAccidentRiskEvaluator()

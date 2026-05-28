@@ -14,6 +14,7 @@ public final class SimpleAccidentRiskEvaluator {
         let level = riskLevel(for: score)
 
         return AccidentRiskResultModel(
+            userLocation: userLocation,
             level: level,
             score: score,
             nearbyCount: nearbyAccidents.count,
