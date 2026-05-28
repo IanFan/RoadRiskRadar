@@ -6,7 +6,38 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A43DA6542FC7DAA800812807 /* RoadRiskCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A43DA64C2FC7DAA800812807 /* RoadRiskCore.framework */; };
+		A43DA6552FC7DAA800812807 /* RoadRiskCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A43DA64C2FC7DAA800812807 /* RoadRiskCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A43DA8D22FC8187E00812807 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = A43DA8D12FC8187E00812807 /* GoogleMaps */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A43DA6522FC7DAA800812807 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A4D2AD942FC7D89500977767 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A43DA64B2FC7DAA800812807;
+			remoteInfo = RoadRiskCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A43DA6562FC7DAA800812807 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A43DA6552FC7DAA800812807 /* RoadRiskCore.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		A43DA64C2FC7DAA800812807 /* RoadRiskCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = RoadRiskCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		A4D2AD9C2FC7D89500977767 /* RoadRiskRadar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoadRiskRadar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -21,6 +52,11 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A43DA64D2FC7DAA800812807 /* RoadRiskCore */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RoadRiskCore;
+			sourceTree = "<group>";
+		};
 		A4D2AD9E2FC7D89500977767 /* RoadRiskRadar */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -32,10 +68,19 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		A43DA6492FC7DAA800812807 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A4D2AD992FC7D89500977767 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A43DA8D22FC8187E00812807 /* GoogleMaps in Frameworks */,
+				A43DA6542FC7DAA800812807 /* RoadRiskCore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -46,6 +91,7 @@
 			isa = PBXGroup;
 			children = (
 				A4D2AD9E2FC7D89500977767 /* RoadRiskRadar */,
+				A43DA64D2FC7DAA800812807 /* RoadRiskCore */,
 				A4D2AD9D2FC7D89500977767 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,13 +100,47 @@
 			isa = PBXGroup;
 			children = (
 				A4D2AD9C2FC7D89500977767 /* RoadRiskRadar.app */,
+				A43DA64C2FC7DAA800812807 /* RoadRiskCore.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
+/* Begin PBXHeadersBuildPhase section */
+		A43DA6472FC7DAA800812807 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
 /* Begin PBXNativeTarget section */
+		A43DA64B2FC7DAA800812807 /* RoadRiskCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A43DA6592FC7DAA800812807 /* Build configuration list for PBXNativeTarget "RoadRiskCore" */;
+			buildPhases = (
+				A43DA6472FC7DAA800812807 /* Headers */,
+				A43DA6482FC7DAA800812807 /* Sources */,
+				A43DA6492FC7DAA800812807 /* Frameworks */,
+				A43DA64A2FC7DAA800812807 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A43DA64D2FC7DAA800812807 /* RoadRiskCore */,
+			);
+			name = RoadRiskCore;
+			packageProductDependencies = (
+			);
+			productName = RoadRiskCore;
+			productReference = A43DA64C2FC7DAA800812807 /* RoadRiskCore.framework */;
+			productType = "com.apple.product-type.framework";
+		};
 		A4D2AD9B2FC7D89500977767 /* RoadRiskRadar */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A4D2ADAF2FC7D89700977767 /* Build configuration list for PBXNativeTarget "RoadRiskRadar" */;
@@ -68,16 +148,19 @@
 				A4D2AD982FC7D89500977767 /* Sources */,
 				A4D2AD992FC7D89500977767 /* Frameworks */,
 				A4D2AD9A2FC7D89500977767 /* Resources */,
+				A43DA6562FC7DAA800812807 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A43DA6532FC7DAA800812807 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				A4D2AD9E2FC7D89500977767 /* RoadRiskRadar */,
 			);
 			name = RoadRiskRadar;
 			packageProductDependencies = (
+				A43DA8D12FC8187E00812807 /* GoogleMaps */,
 			);
 			productName = RoadRiskRadar;
 			productReference = A4D2AD9C2FC7D89500977767 /* RoadRiskRadar.app */;
@@ -93,6 +176,9 @@
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
+					A43DA64B2FC7DAA800812807 = {
+						CreatedOnToolsVersion = 26.5;
+					};
 					A4D2AD9B2FC7D89500977767 = {
 						CreatedOnToolsVersion = 26.5;
 					};
@@ -107,17 +193,28 @@
 			);
 			mainGroup = A4D2AD932FC7D89500977767;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A43DA8D02FC8187E00812807 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A4D2AD9D2FC7D89500977767 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				A4D2AD9B2FC7D89500977767 /* RoadRiskRadar */,
+				A43DA64B2FC7DAA800812807 /* RoadRiskCore */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		A43DA64A2FC7DAA800812807 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A4D2AD9A2FC7D89500977767 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -128,6 +225,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		A43DA6482FC7DAA800812807 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A4D2AD982FC7D89500977767 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -137,7 +241,91 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A43DA6532FC7DAA800812807 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A43DA64B2FC7DAA800812807 /* RoadRiskCore */;
+			targetProxy = A43DA6522FC7DAA800812807 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		A43DA6572FC7DAA800812807 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S89Z92E5EE;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.RoadRiskRadar.RoadRiskCore;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A43DA6582FC7DAA800812807 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S89Z92E5EE;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = com.RoadRiskRadar.RoadRiskCore;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		A4D2ADB02FC7D89700977767 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -326,6 +514,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		A43DA6592FC7DAA800812807 /* Build configuration list for PBXNativeTarget "RoadRiskCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A43DA6572FC7DAA800812807 /* Debug */,
+				A43DA6582FC7DAA800812807 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		A4D2AD972FC7D89500977767 /* Build configuration list for PBXProject "RoadRiskRadar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -345,6 +542,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A43DA8D02FC8187E00812807 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A43DA8D12FC8187E00812807 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A43DA8D02FC8187E00812807 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A4D2AD942FC7D89500977767 /* Project object */;
 }
